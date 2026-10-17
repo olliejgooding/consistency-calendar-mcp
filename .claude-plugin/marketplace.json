@@ -1,0 +1,12 @@
+{
+  "name": "consistency-calendar",
+  "owner": { "name": "Responsive Data Solutions Limited", "url": "https://consistencycalendar.com" },
+  "description": "Consistency Calendar: goal-with-a-deadline to dated daily plan, as an MCP server plus an agent skill.",
+  "plugins": [
+    {
+      "name": "consistency-calendar",
+      "source": ".",
+      "description": "Turn a goal with a deadline into a private, dated, evidence-based execution calendar. MCP server + planning skill."
+    }
+  ]
+}

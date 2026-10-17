@@ -14,6 +14,25 @@ Consistency Calendar is a hosted remote MCP server for races, professional certi
 
 Use the endpoint URL directly in any MCP client that supports remote Streamable HTTP servers.
 
+### Claude Code plugin (server + skill)
+
+This repository is also a Claude Code plugin marketplace. Installing the plugin connects the server and adds the `plan-a-goal` skill, which tells the agent when to reach for Consistency Calendar and how to run the tools well:
+
+```bash
+claude plugin marketplace add olliejgooding/consistency-calendar-mcp
+claude plugin install consistency-calendar@consistency-calendar
+```
+
+Or connect the server alone:
+
+```bash
+claude mcp add --transport http consistency-calendar https://consistencycalendar.com/mcp
+```
+
+### Agent skill
+
+[`skills/plan-a-goal/SKILL.md`](skills/plan-a-goal/SKILL.md) is a standard Agent Skill. It works in any agent that supports skills, alongside the MCP server: it covers when to use the server, the create → validate → share flow, check-ins and revisions, and what is out of scope.
+
 ## Tools
 
 | Tool | Purpose |

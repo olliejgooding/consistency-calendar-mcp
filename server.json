@@ -3,7 +3,7 @@
   "name": "io.github.olliejgooding/consistency-calendar",
   "title": "Consistency Calendar",
   "description": "Turn any goal with a deadline into a private, gamified, evidence-based execution calendar.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": {
     "url": "https://github.com/olliejgooding/consistency-calendar-mcp",
     "source": "github"
@@ -12,7 +12,9 @@
     {
       "src": "https://consistencycalendar.com/plugin-logo-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
@@ -22,4 +24,3 @@
     }
   ]
 }
-
