@@ -1,5 +1,7 @@
 # Consistency Calendar MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-olliejgooding-consistency-calendar-mcp-158c9eab/badge.svg)](https://www.tensorblock.co/mcp/servers/github-olliejgooding-consistency-calendar-mcp-158c9eab)
+
 Turn a goal with a deadline into a private, gamified, evidence-based execution calendar.
 
 Consistency Calendar is a hosted remote MCP server for races, professional certifications, savings goals, life events, and other dated projects. An AI assistant interviews the user, validates a structured plan, creates a private calendar, and can later revise that plan without losing completed-item history.
